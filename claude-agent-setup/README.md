@@ -1,7 +1,6 @@
 # Nastavení mého kódovacího agenta (Claude Code)
 
-Agent: **Claude Code** (desktop aplikace, Windows). Bez pluginů a marketplace –
-vše je v běžných souborech v repozitáři, stačí je zkopírovat do projektu.
+Agent: **Claude Code** (desktop aplikace, Windows).
 
 ## Struktura
 
